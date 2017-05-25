@@ -1,0 +1,43 @@
+Sources:
+* http://www.mono-project.com/docs/advanced/embedding/scripting/
+* https://github.com/mono/mono/tree/master/samples/embed
+* http://mono.1490590.n4.nabble.com/reloading-mono-domain-or-assemblies-td2324212.html
+* http://docs.go-mono.com/?link=xhtml%3adeploy%2fmono-api-gc.html
+* http://mono.1490590.n4.nabble.com/Why-doesn-t-Mono-include-full-stack-trace-information-into-exception-td4661635.html
+* http://mono.1490590.n4.nabble.com/Running-Mono-Performance-Counters-on-Linux-td4661745.html
+* http://www.mono-project.com/archived/mono_performance_counters/
+* http://stackoverflow.com/questions/23069596/mono-human-readable-gc-statistics-in-runtime
+* http://stackoverflow.com/questions/10138015/unloading-mono-domains-in-multithreaded-context
+* http://mono.1490590.n4.nabble.com/embedded-mono-and-NET-4-0-assemblies-peculiar-error-td3991186.html
+* http://stackoverflow.com/questions/36094802/embeded-mono-load-assemblies-from-memory
+* http://stackoverflow.com/questions/22669928/mono-fails-to-load-a-dll
+* http://mono.1490590.n4.nabble.com/crash-at-mono-class-vtable-td4665544.html
+* http://mono.1490590.n4.nabble.com/Invoking-method-from-base-class-in-embedded-environment-td1525339.html
+* http://stackoverflow.com/questions/34942586/monoobject-to-c-bool
+* http://mono.1490590.n4.nabble.com/Creating-new-appdomain-in-mono-embedding-td3736840.html
+* http://lists.ximian.com/pipermail/mono-devel-list/2006-January/016594.html
+* https://github.com/PoppermostProductions/Embedded-Mono-Sample/blob/master/Source/mono/tests/appdomain-unload.cs
+* http://lists.ximian.com/pipermail/mono-list/2015-March/051598.html / http://mono.1490590.n4.nabble.com/Embedded-API-Getting-assembly-version-via-MonoAssemblyName-td4665713.html
+* http://stackoverflow.com/questions/8372935/embedded-mono-keeping-references-to-c-sharp-objects-in-c
+* http://stackoverflow.com/questions/27791195/embedded-mono-with-multiple-assemblies?rq=1
+* http://mono.1490590.n4.nabble.com/Help-with-embedded-mono-mono-runtime-object-init-td3529932.html
+* http://mono.1490590.n4.nabble.com/embedding-quot-moving-from-mono-runtime-invoke-to-mono-method-get-unmanaged-thunk-quot-or-quot-how-t-td4666935.html
+* http://stackoverflow.com/questions/11561599/when-are-c-sharp-objects-garbage-collected-when-using-embedded-mono-libmono-2-0
+* http://lists.ximian.com/pipermail/mono-bugs/2007-September/061819.html
+* http://stackoverflow.com/questions/5646194/embedding-mono-parallel-activation-of-domains
+* http://mono.1490590.n4.nabble.com/mono-embedded-tp4669054.html
+* http://mono.1490590.n4.nabble.com/Mono-embedding-tp1501934.html
+* http://stackoverflow.com/questions/10290154/mono-and-appdomain-security-permissionsets
+* https://github.com/mono/mono/blob/master/mono/tests/appdomain.cs
+* https://github.com/mono/mono/blob/master/mono/tests/appdomain-unload.cs
+* http://stackoverflow.com/questions/27961738/catch-an-exception-in-embedded-mono
+* http://www.giorgosdimtsas.net/embedded-mono-generic-method/
+* http://www.giorgosdimtsas.net/embedding-mono-in-your-c-application/
+* http://lists.ximian.com/pipermail/mono-devel-list/2011-April/037419.html
+* http://mono.1490590.n4.nabble.com/Threading-Examples-Document-Tutorial-td4664030.html
+* http://marc.info/?l=mono-devel-list&m=130271519813382&w=2
+* http://stackoverflow.com/questions/10793256/embedded-mono-how-to-use-mono-runtime-invoke-on-different-thread
+* http://stackoverflow.com/questions/22261841/mono-embedding-get-monoclass-without-knowing-the-namespace
+* http://stackoverflow.com/questions/2345657/p-invoke-and-mono-entrypointnotfoundexception
+
+* https://joshdata.wordpress.com/2006/11/29/embedding-a-javascript-interpreter-with-mono/
