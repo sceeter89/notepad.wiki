@@ -1,6 +1,8 @@
 It's quite obvious how to use Visual Studio debugger attached to running Unity Editor instance. However less obvious thing is how to attach VS debugger to Unity Player running on remote Android device. Following steps were tested on Windows 10 + Visual Studio 2015 + Unity 5.5.3.
 
-First thing to do is to connect Android device to PC via WiFi:
+First - make sure your device is connected via USB to PC.
+
+Next thing to do is to connect Android device to PC via WiFi:
 1. `adb tcpip 5555`
 1. Find out device's IP Address
 1. `adb connect <ip address>`
