@@ -1,4 +1,5 @@
 Sources:
+
 * http://www.mono-project.com/docs/advanced/embedding/scripting/
 * https://github.com/mono/mono/tree/master/samples/embed
 * http://mono.1490590.n4.nabble.com/reloading-mono-domain-or-assemblies-td2324212.html
@@ -39,5 +40,4 @@ Sources:
 * http://stackoverflow.com/questions/10793256/embedded-mono-how-to-use-mono-runtime-invoke-on-different-thread
 * http://stackoverflow.com/questions/22261841/mono-embedding-get-monoclass-without-knowing-the-namespace
 * http://stackoverflow.com/questions/2345657/p-invoke-and-mono-entrypointnotfoundexception
-
 * https://joshdata.wordpress.com/2006/11/29/embedding-a-javascript-interpreter-with-mono/
